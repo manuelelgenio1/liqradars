@@ -1,15 +1,117 @@
 {
  "schema": 1,
- "source": "okx-liquidation-orders + velas: okx 12",
+ "source": "okx-liquidation-orders + velas: okx 5",
  "lastError": null,
  "burstUsd": 250000,
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1796435576601,
- "lastDataAt": 1796435576601,
- "runs": 383,
+ "updatedAt": 1796467798991,
+ "lastDataAt": 1796467798991,
+ "runs": 384,
  "obs": [
+  {
+   "id": "srv-1796466720000-SOLUSDT",
+   "ts": 1796466720000,
+   "symbol": "SOLUSDT",
+   "dominant": "long",
+   "notional": 279389,
+   "purity": 0.8851,
+   "price": 55.7
+  },
+  {
+   "id": "srv-1796466540000-ETHUSDT",
+   "ts": 1796466540000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 401434,
+   "purity": 0.9927,
+   "price": 1391.82
+  },
+  {
+   "id": "srv-1796466480000-BTCUSDT",
+   "ts": 1796466480000,
+   "symbol": "BTCUSDT",
+   "dominant": "long",
+   "notional": 437865,
+   "purity": 1,
+   "price": 44264.4
+  },
+  {
+   "id": "srv-1796464680000-BTCUSDT",
+   "ts": 1796464680000,
+   "symbol": "BTCUSDT",
+   "dominant": "long",
+   "notional": 415020,
+   "purity": 1,
+   "price": 44319.4
+  },
+  {
+   "id": "srv-1796462160000-BTCUSDT",
+   "ts": 1796462160000,
+   "symbol": "BTCUSDT",
+   "dominant": "long",
+   "notional": 485931,
+   "purity": 1,
+   "price": 44803.9,
+   "fwdPct": -0.2491,
+   "resolvedTs": 1796465760000
+  },
+  {
+   "id": "srv-1796462160000-ETHUSDT",
+   "ts": 1796462160000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 900769,
+   "purity": 1,
+   "price": 1400.4,
+   "fwdPct": 0.5827,
+   "resolvedTs": 1796465760000
+  },
+  {
+   "id": "srv-1796459820000-BTCUSDT",
+   "ts": 1796459820000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 793541,
+   "purity": 1,
+   "price": 45189.2,
+   "fwdPct": -1.4607,
+   "resolvedTs": 1796463420000
+  },
+  {
+   "id": "srv-1796450040000-ETHUSDT",
+   "ts": 1796450040000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 301154,
+   "purity": 1,
+   "price": 1397.89,
+   "fwdPct": 0.8892,
+   "resolvedTs": 1796453640000
+  },
+  {
+   "id": "srv-1796443800000-ETHUSDT",
+   "ts": 1796443800000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 596319,
+   "purity": 1,
+   "price": 1403.14,
+   "fwdPct": 0.3706,
+   "resolvedTs": 1796447400000
+  },
+  {
+   "id": "srv-1796437980000-ETHUSDT",
+   "ts": 1796437980000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 309910,
+   "purity": 1,
+   "price": 1384.33,
+   "fwdPct": 0.4551,
+   "resolvedTs": 1796441580000
+  },
   {
    "id": "srv-1796434020000-BTCUSDT",
    "ts": 1796434020000,
@@ -17,7 +119,9 @@
    "dominant": "long",
    "notional": 471466,
    "purity": 1,
-   "price": 44105.5
+   "price": 44105.5,
+   "fwdPct": 0.4544,
+   "resolvedTs": 1796437620000
   },
   {
    "id": "srv-1796432220000-ETHUSDT",
@@ -26,7 +130,9 @@
    "dominant": "long",
    "notional": 400088,
    "purity": 1,
-   "price": 1393.72
+   "price": 1393.72,
+   "fwdPct": -2.2809,
+   "resolvedTs": 1796435820000
   },
   {
    "id": "srv-1796431320000-BTCUSDT",
