@@ -6,10 +6,52 @@
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1797640506300,
- "lastDataAt": 1797640506300,
- "runs": 415,
+ "updatedAt": 1797661191533,
+ "lastDataAt": 1797661191533,
+ "runs": 416,
  "obs": [
+  {
+   "id": "srv-1797659100000-ETHUSDT",
+   "ts": 1797659100000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 3174851,
+   "purity": 1,
+   "price": 1573.45
+  },
+  {
+   "id": "srv-1797651600000-ETHUSDT",
+   "ts": 1797651600000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 395897,
+   "purity": 1,
+   "price": 1562.4,
+   "fwdPct": -0.3386,
+   "resolvedTs": 1797655200000
+  },
+  {
+   "id": "srv-1797643740000-BTCUSDT",
+   "ts": 1797643740000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 2068415,
+   "purity": 1,
+   "price": 46790.5,
+   "fwdPct": 0.277,
+   "resolvedTs": 1797647340000
+  },
+  {
+   "id": "srv-1797643740000-ETHUSDT",
+   "ts": 1797643740000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 623037,
+   "purity": 0.9957,
+   "price": 1556.46,
+   "fwdPct": 0.5153,
+   "resolvedTs": 1797647340000
+  },
   {
    "id": "srv-1797640440000-BTCUSDT",
    "ts": 1797640440000,
@@ -17,7 +59,9 @@
    "dominant": "short",
    "notional": 481979,
    "purity": 0.9995,
-   "price": 45984
+   "price": 45984,
+   "fwdPct": 1.6445,
+   "resolvedTs": 1797644040000
   },
   {
    "id": "srv-1797640440000-ETHUSDT",
@@ -26,7 +70,9 @@
    "dominant": "short",
    "notional": 1861532,
    "purity": 1,
-   "price": 1532.05
+   "price": 1532.05,
+   "fwdPct": 1.3616,
+   "resolvedTs": 1797644040000
   },
   {
    "id": "srv-1797640440000-SOLUSDT",
@@ -35,7 +81,9 @@
    "dominant": "short",
    "notional": 979424,
    "purity": 0.9977,
-   "price": 59.48
+   "price": 59.48,
+   "fwdPct": -0.3194,
+   "resolvedTs": 1797644040000
   },
   {
    "id": "srv-1797640440000-XRPUSDT",
@@ -44,7 +92,9 @@
    "dominant": "short",
    "notional": 406461,
    "purity": 1,
-   "price": 0.7813
+   "price": 0.7813,
+   "fwdPct": 0.6272,
+   "resolvedTs": 1797644040000
   },
   {
    "id": "srv-1797633180000-ETHUSDT",
