@@ -1,15 +1,70 @@
 {
  "schema": 1,
- "source": "okx-liquidation-orders + velas: okx 6",
+ "source": "okx-liquidation-orders + velas: okx 4",
  "lastError": null,
  "burstUsd": 250000,
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1797930027064,
- "lastDataAt": 1797930027064,
- "runs": 429,
+ "updatedAt": 1797958335676,
+ "lastDataAt": 1797958335676,
+ "runs": 430,
  "obs": [
+  {
+   "id": "srv-1797952800000-ETHUSDT",
+   "ts": 1797952800000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 405206,
+   "purity": 1,
+   "price": 1464.02,
+   "fwdPct": 0.4126,
+   "resolvedTs": 1797956400000
+  },
+  {
+   "id": "srv-1797943560000-ETHUSDT",
+   "ts": 1797943560000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 395405,
+   "purity": 1,
+   "price": 1465.37,
+   "fwdPct": -0.0566,
+   "resolvedTs": 1797947160000
+  },
+  {
+   "id": "srv-1797940500000-BTCUSDT",
+   "ts": 1797940500000,
+   "symbol": "BTCUSDT",
+   "dominant": "long",
+   "notional": 420193,
+   "purity": 1,
+   "price": 45351.1,
+   "fwdPct": -0.2891,
+   "resolvedTs": 1797944100000
+  },
+  {
+   "id": "srv-1797935760000-BTCUSDT",
+   "ts": 1797935760000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 720904,
+   "purity": 1,
+   "price": 45723.5,
+   "fwdPct": -0.4558,
+   "resolvedTs": 1797939360000
+  },
+  {
+   "id": "srv-1797935340000-ETHUSDT",
+   "ts": 1797935340000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 533521,
+   "purity": 1,
+   "price": 1473.76,
+   "fwdPct": 0.0231,
+   "resolvedTs": 1797938940000
+  },
   {
    "id": "srv-1797928620000-BTCUSDT",
    "ts": 1797928620000,
@@ -17,7 +72,9 @@
    "dominant": "short",
    "notional": 271088,
    "purity": 1,
-   "price": 45522.8
+   "price": 45522.8,
+   "fwdPct": -0.3339,
+   "resolvedTs": 1797932220000
   },
   {
    "id": "srv-1797928620000-ETHUSDT",
@@ -26,7 +83,9 @@
    "dominant": "short",
    "notional": 452783,
    "purity": 1,
-   "price": 1466.61
+   "price": 1466.61,
+   "fwdPct": -0.0852,
+   "resolvedTs": 1797932220000
   },
   {
    "id": "srv-1797921660000-BTCUSDT",
