@@ -6,10 +6,21 @@
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1798290919973,
- "lastDataAt": 1798290919973,
- "runs": 445,
+ "updatedAt": 1798308711718,
+ "lastDataAt": 1798308711718,
+ "runs": 446,
  "obs": [
+  {
+   "id": "srv-1798293300000-BTCUSDT",
+   "ts": 1798293300000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 390931,
+   "purity": 1,
+   "price": 49426.2,
+   "fwdPct": -0.1691,
+   "resolvedTs": 1798296900000
+  },
   {
    "id": "srv-1798282380000-BTCUSDT",
    "ts": 1798282380000,
