@@ -1,15 +1,79 @@
 {
  "schema": 1,
- "source": "okx-liquidation-orders + velas: binance 4",
+ "source": "okx-liquidation-orders + velas: okx 4",
  "lastError": null,
  "burstUsd": 250000,
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1798488316745,
- "lastDataAt": 1798488316745,
- "runs": 454,
+ "updatedAt": 1798513216881,
+ "lastDataAt": 1798513216881,
+ "runs": 455,
  "obs": [
+  {
+   "id": "srv-1798510080000-BTCUSDT",
+   "ts": 1798510080000,
+   "symbol": "BTCUSDT",
+   "dominant": "long",
+   "notional": 432829,
+   "purity": 1,
+   "price": 48759.3
+  },
+  {
+   "id": "srv-1798506660000-BTCUSDT",
+   "ts": 1798506660000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 397729,
+   "purity": 1,
+   "price": 49155.5,
+   "fwdPct": -0.886,
+   "resolvedTs": 1798510260000
+  },
+  {
+   "id": "srv-1798506660000-ETHUSDT",
+   "ts": 1798506660000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 418809,
+   "purity": 1,
+   "price": 1580.59,
+   "fwdPct": -0.8731,
+   "resolvedTs": 1798510260000
+  },
+  {
+   "id": "srv-1798500600000-BTCUSDT",
+   "ts": 1798500600000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 446533,
+   "purity": 1,
+   "price": 49059.2,
+   "fwdPct": -0.255,
+   "resolvedTs": 1798504200000
+  },
+  {
+   "id": "srv-1798500600000-ETHUSDT",
+   "ts": 1798500600000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 417741,
+   "purity": 1,
+   "price": 1572.8,
+   "fwdPct": -0.1062,
+   "resolvedTs": 1798504200000
+  },
+  {
+   "id": "srv-1798491960000-ETHUSDT",
+   "ts": 1798491960000,
+   "symbol": "ETHUSDT",
+   "dominant": "short",
+   "notional": 273039,
+   "purity": 1,
+   "price": 1558.63,
+   "fwdPct": -0.0244,
+   "resolvedTs": 1798495560000
+  },
   {
    "id": "srv-1798488120000-ETHUSDT",
    "ts": 1798488120000,
@@ -17,7 +81,9 @@
    "dominant": "short",
    "notional": 384600,
    "purity": 1,
-   "price": 1551.43
+   "price": 1551.43,
+   "fwdPct": 0.2482,
+   "resolvedTs": 1798491720000
   },
   {
    "id": "srv-1798471620000-BTCUSDT",
