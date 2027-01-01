@@ -1,15 +1,37 @@
 {
  "schema": 1,
- "source": "okx-liquidation-orders + velas: okx 2",
+ "source": "okx-liquidation-orders + velas: okx 4",
  "lastError": null,
  "burstUsd": 250000,
  "windowMs": 60000,
  "cooldownMs": 1800000,
  "horizonMs": 3600000,
- "updatedAt": 1798764257881,
- "lastDataAt": 1798764257882,
- "runs": 465,
+ "updatedAt": 1798792075791,
+ "lastDataAt": 1798792075791,
+ "runs": 466,
  "obs": [
+  {
+   "id": "srv-1798785120000-BTCUSDT",
+   "ts": 1798785120000,
+   "symbol": "BTCUSDT",
+   "dominant": "short",
+   "notional": 551869,
+   "purity": 1,
+   "price": 49397.9,
+   "fwdPct": -0.1577,
+   "resolvedTs": 1798788720000
+  },
+  {
+   "id": "srv-1798766160000-ETHUSDT",
+   "ts": 1798766160000,
+   "symbol": "ETHUSDT",
+   "dominant": "long",
+   "notional": 626093,
+   "purity": 1,
+   "price": 1586.48,
+   "fwdPct": 0.2528,
+   "resolvedTs": 1798769760000
+  },
   {
    "id": "srv-1798745760000-ETHUSDT",
    "ts": 1798745760000,
